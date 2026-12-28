@@ -14,6 +14,7 @@
 | ------- |
 | [0066-plus-one](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0268-missing-number) |
+| [1470-shuffle-the-array](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1470-shuffle-the-array) |
 ## Math
 |  |
 | ------- |
