@@ -15,6 +15,7 @@
 | [0066-plus-one](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0485-max-consecutive-ones) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1470-shuffle-the-array) |
 ## Math
 |  |
@@ -25,6 +26,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0268-missing-number) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -37,4 +39,9 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0268-missing-number) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
