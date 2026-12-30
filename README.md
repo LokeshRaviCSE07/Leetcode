@@ -15,6 +15,7 @@
 | [0001-two-sum](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0268-missing-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1470-shuffle-the-array) |
@@ -28,6 +29,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0268-missing-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/LokeshRaviCSE07/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Binary Search
 |  |
